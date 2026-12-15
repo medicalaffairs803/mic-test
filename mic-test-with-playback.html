@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Mic Test With Playback | Free Online Microphone Test</title>
+
+  <meta name="description" content="Mic test with playback lets you record a short clip and hear how you sound. Free in your browser. No download and no sign up needed." />
+  <meta name="keywords" content="mic test with playback, mic playback test, microphone test with playback, hear yourself mic test, live mic playback" />
+  <meta name="robots" content="index, follow"/>
+
+  <link rel="canonical" href="https://testmics.com/mic-test-with-playback.html"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Mic Test With Playback | Free Online Microphone Test"/>
+  <meta property="og:description" content="Mic test with playback lets you record a short clip and hear how you sound. Free in your browser. No download and no sign up needed."/>
+  <meta property="og:url" content="https://testmics.com/mic-test-with-playback.html"/>
+  <meta property="og:image" content="https://testmics.com/images/playback-1-record.webp"/>
+
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="Mic Test With Playback | Free Online Microphone Test"/>
+  <meta name="twitter:description" content="Mic test with playback lets you record a short clip and hear how you sound. Free in your browser. No download and no sign up needed."/>
+
+  <style>
+/* style.css inlined 2026-10-22 for PageSpeed (master copy: style.css in repo) */
+/* Self-hosted Inter variable font (added 2026-10-22; replaces Google Fonts - no third-party request, no layout shift) */
+@font-face{
+  font-family:'Inter';
+  src:url('fonts/inter-var.woff2') format('woff2');
+  font-weight:400 900;
+  font-style:normal;
+  font-display:optional;
+}
+
+/* ===================================
+   MIC TEST PRO — STYLE.CSS
+=================================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+
+  --bg:#f7f8f5;
+  --card:#ffffff;
+  --card2:#eef2f0;
+  --border:rgba(15,23,42,.12);
+  --table-border:#94a3b8;
+
+  --text:#1a2433;
+  --text2:#21304a;
+
+  --blue:#16a34a;
+  --cyan:#15803d;
+  --green:#16a34a;
+  --red:#ef4444;
+  --yellow:#b45309;
+
+  --gradient:
+  linear-gradient(
+  135deg,
+  #eef3ee 0%,
+  #f7f8f5 100%
+  );
+
+  --radius:18px;
+
+  --shadow:
+  0 10px 30px rgba(15,23,42,.08);
+
+}
+
+/* Global text readability (2026-11-26): root 16px→17.5px so all rem text scales up,
+   body weight 400→450, --text2 darkened #4a5a72→#2b3a52.
+   Round 2 (2026-11-26): root 17.5px→19px, body weight 450→500, --text2 #2b3a52→#21304a;
+   h1/h2 rem sizes trimmed slightly so headings stay proportionate at the larger root. */
+html{
+  scroll-behavior:smooth;
+  font-size:19px;
+}
+
+body{
+
+  font-family:
+  'Inter',
+  sans-serif;
+
+  font-weight:500;
+
+  background:
+  var(--bg);
+
+  color:
+  var(--text);
+
+  line-height:
+  1.7;
+
+  overflow-x:hidden;
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+ min-height: auto;
+
+  background:
+  radial-gradient(
+  circle at top,
+  rgba(22,163,74,.10),
+  transparent 30%
+  ),
+  var(--gradient);
+
+  padding:
+  30px 20px 80px;
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.topbar{
+
+  max-width:1200px;
+
+  margin:auto;
+
+  display:flex;
+
+  justify-content:
+  space-between;
+
+  align-items:center;
+
+  margin-bottom:20px;
+
+}
+
+.logo{
+
+  font-size:1.5rem;
+
+  font-weight:800;
+
+  color:#1a2433;
+
+}
+
+.nav-links{
+
+  display:flex;
+
+  gap:30px;
+
+}
+
+.nav-links a{
+
+  color:var(--text2);
+
+  text-decoration:none;
+
+  transition:.3s;
+
+  font-weight:600;
+
+}
+
+.nav-links a:hover{
+
+  color:#1a2433;
+
+}
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content{
+
+  max-width:1000px;
+
+  margin:auto;
+
+  text-align:center;
+
+}
+
+.hero-content h1{
+
+  font-size:3.6rem;
+
+  line-height:1.1;
+
+  margin-bottom:25px;
+
+  font-weight:900;
+
+}
+
+.hero-text{
+
+  max-width:800px;
+
+  margin:auto;
+
+  color:var(--text2);
+
+  font-size:1.15rem;
+
+  margin-bottom:50px;
+
+}
+
+/* =========================
+   TOOL CARD
+========================= */
+
+.tool-card{
+
+  background:
+  #ffffff;
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  var(--radius);
+
+  padding:
+  35px;
+
+  box-shadow:
+  var(--shadow);
+
+  backdrop-filter:
+  blur(10px);
+
+}
+
+.status-row{
+
+  display:flex;
+
+  justify-content:
+  space-between;
+
+  gap:20px;
+
+  flex-wrap:wrap;
+
+margin-bottom:25px;
+
+}
+
+.status-box{
+
+  background:
+  var(--card2);
+
+  border:
+  1px solid var(--border);
+
+  padding:
+  14px 18px;
+
+  border-radius:
+  12px;
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  color:#1a2433;
+
+  font-weight:600;
+
+}
+
+.dot{
+
+  width:12px;
+
+  height:12px;
+
+  border-radius:50%;
+
+  background:var(--yellow);
+
+  animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+  0%{
+    transform:scale(1);
+    opacity:1;
+  }
+
+  50%{
+    transform:scale(1.3);
+    opacity:.7;
+  }
+
+  100%{
+    transform:scale(1);
+    opacity:1;
+  }
+
+}
+
+/* =========================
+   VISUALIZER
+========================= */
+
+.visualizer-wrap{
+
+  background:
+  #eef2f0;
+
+  border-radius:
+  16px;
+
+  border:
+  1px solid var(--border);
+
+  padding:
+  20px;
+
+  margin-bottom:80px;
+
+}
+
+#visualizer{
+
+  width:100%;
+
+  height:140px;
+
+  display:block;
+
+}
+
+/* =========================
+   AUDIO METER
+========================= */
+
+.meter-wrap{
+
+  margin-bottom:30px;
+
+}
+
+.meter-bar{
+
+  width:100%;
+
+  height:20px;
+
+  background:
+  #e2e8e2;
+
+  border-radius:
+  100px;
+
+  overflow:hidden;
+
+  border:
+  1px solid var(--border);
+
+}
+
+.meter-fill{
+
+  width:0%;
+
+  height:100%;
+
+  background:
+  linear-gradient(
+  90deg,
+  var(--green),
+  var(--cyan),
+  var(--blue)
+  );
+
+  transition:
+  width .1s linear;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.tool-actions{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:20px;
+
+  margin-bottom:35px;
+
+  flex-wrap:wrap;
+
+}
+
+.tool-actions button{
+
+  border:none;
+
+  padding:
+  15px 28px;
+
+  border-radius:
+  14px;
+
+  cursor:pointer;
+
+  font-size:1rem;
+
+  font-weight:700;
+
+  transition:.3s;
+
+}
+
+#startBtn{
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--blue),
+  var(--cyan)
+  );
+
+  color:white;
+
+}
+
+#startBtn:hover{
+
+  transform:
+  translateY(-2px);
+
+}
+
+#stopBtn{
+
+  background:
+  #eef2f0;
+
+  color:#1a2433;
+
+  border:
+  1px solid var(--border);
+
+}
+
+/* =========================
+   INFO GRID
+========================= */
+
+.tool-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(4,1fr);
+
+  gap:20px;
+
+}
+
+.info-card{
+
+  background:
+  var(--card2);
+
+  border:
+  1px solid var(--border);
+
+  padding:
+  22px;
+
+  border-radius:
+  16px;
+
+}
+
+.info-card h3{
+
+  margin-bottom:10px;
+
+  font-size:1rem;
+
+  color:var(--text2);
+
+}
+
+.info-card p{
+
+  font-size:1.2rem;
+
+  font-weight:800;
+
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.content-section{
+
+padding: 5px 20px;
+}
+
+.container{
+
+  max-width:1100px;
+
+  margin:auto;
+
+}
+
+.content-section h2{
+
+  font-size:2.15rem;
+
+  margin-bottom:25px;
+
+  line-height:1.2;
+
+}
+
+.content-section p{
+
+  color:var(--text2);
+
+  margin-bottom:20px;
+
+  font-size:1.05rem;
+
+}
+
+/* =========================
+   TOC
+========================= */
+
+.toc{
+
+  background:
+  var(--card);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  var(--radius);
+
+  padding:
+  30px;
+
+}
+
+.toc summary h2{
+
+  display:inline;
+
+  font-size:1.5rem;
+
+}
+
+.toc ul{
+
+  margin-top:20px;
+
+  display:grid;
+
+  gap:15px;
+
+}
+
+.toc a{
+
+  color:#15803d;
+
+  text-decoration:none;
+
+  transition:.3s;
+
+}
+
+.toc a:hover{
+
+  color:#14532d;
+
+}
+
+/* =========================
+   STEPS
+========================= */
+
+.steps{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(2,1fr);
+
+  gap:20px;
+
+}
+
+.step{
+
+  background:
+  var(--card);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  16px;
+
+  padding:
+  25px;
+
+  transition:.3s;
+
+}
+
+.step:hover{
+
+  transform:
+  translateY(-2px);
+
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+
+  border-color:
+  rgba(22,163,74,.45);
+
+}
+
+.step span{
+
+  width:40px;
+
+  height:40px;
+
+  border-radius:50%;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  margin-bottom:15px;
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--blue),
+  var(--cyan)
+  );
+
+  font-weight:800;
+
+  color:#fff;
+
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:22px;
+
+}
+
+.feature-card{
+
+  background:
+  var(--card);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  16px;
+
+  padding:
+  28px;
+
+  transition:.3s;
+
+}
+
+.feature-card:hover{
+
+  transform:
+  translateY(-2px);
+
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+
+  border-color:
+  rgba(22,163,74,.45);
+
+}
+.step-card{
+
+transition: .3s;
+
+}
+.step-card:hover{
+
+transform:
+translateY(-2px);
+
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+
+border-color:
+rgba(22,163,74,.45);
+
+}
+
+.feature-card h3{
+
+  margin-bottom:15px;
+
+}
+
+/* =========================
+   BENEFITS
+========================= */
+
+.benefit-list{
+
+  display:grid;
+
+  gap:18px;
+
+  padding-left:20px;
+
+}
+
+.benefit-list li{
+
+  color:var(--text2);
+
+}
+
+/* =========================
+   TABLE
+   Lines highlighted (2026-11-26): cell borders use --table-border
+   (medium slate #94a3b8) instead of the faint --border, and the
+   header row gets a green-tinted background + stronger bottom line.
+========================= */
+
+table{
+
+  width:100%;
+
+  border-collapse:
+  collapse;
+
+  overflow:hidden;
+
+  border-radius:
+  16px;
+
+}
+
+table th,
+table td{
+
+  padding:
+  18px;
+
+  border:
+  1px solid var(--table-border);
+
+}
+
+table th{
+
+  background:
+  #e6efe9;
+
+  border-bottom:
+  2px solid #64748b;
+
+}
+
+table td{
+
+  background:
+  var(--card);
+
+  color:var(--text2);
+
+}
+
+/* Mobile: wide tables scroll sideways inside their card instead of overflowing the page (2026-11-26) */
+@media(max-width:700px){
+
+  table{
+
+    display:block;
+
+    overflow-x:auto;
+
+    -webkit-overflow-scrolling:touch;
+
+  }
+
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq{
+
+  display:grid;
+
+  gap:18px;
+
+}
+
+details{
+
+  background:
+  var(--card);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  14px;
+
+  padding:
+  20px;
+
+  transition:.3s;
+
+}
+
+details:hover{
+
+  transform:
+  translateY(-2px);
+
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+
+  border-color:
+  rgba(22,163,74,.45);
+
+}
+
+.page-img{
+
+  width:100%;
+
+  height:auto;
+
+  display:block;
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  16px;
+
+  margin:
+  10px 0 25px;
+
+}
+
+.h2-icon{
+
+  width:24px;
+
+  height:24px;
+
+  vertical-align:-4px;
+
+  margin-right:10px;
+
+}
+
+summary{
+
+  cursor:pointer;
+
+  font-weight:700;
+
+}
+
+details p{
+
+  margin-top:15px;
+
+}
+
+/* =========================
+   AFFILIATE
+========================= */
+
+.affiliate-card{
+
+  text-decoration:none;
+
+  color:#1a2433;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+
+  padding:
+  20px 20px;
+  border-top:
+  1px solid var(--border);
+
+  text-align:center;
+
+}
+
+.footer-links{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:25px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:20px;
+
+}
+
+.footer-links a{
+
+  color:var(--text2);
+
+  text-decoration:none;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+  .hero-content h1{
+
+    font-size:2.5rem;
+
+  }
+
+  .tool-grid{
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+  }
+
+  .feature-grid{
+
+    grid-template-columns:
+    1fr;
+
+  }
+
+}
+
+@media(max-width:700px){
+
+  .topbar{
+
+    flex-direction:column;
+
+    gap:20px;
+
+  }
+
+  .nav-links{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:16px;
+
+  }
+
+  .hero-content h1{
+
+    font-size:2.05rem;
+
+  }
+
+  .steps{
+
+    grid-template-columns:
+    1fr;
+
+  }
+
+  .tool-grid{
+
+    grid-template-columns:
+    1fr;
+
+  }
+
+  .tool-card{
+
+    padding:22px;
+
+  }
+
+  .content-section h2{
+
+    font-size:1.7rem;
+
+  }
+
+}
+
+.footer-bottom{
+
+  text-align:center;
+
+  width:100%;
+   margin-top: 30px;
+
+}
+
+/* =========================
+   RELATED / INTERNAL LINKS
+========================= */
+
+.related-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:22px;
+
+}
+
+.related-card{
+
+  background:var(--card);
+
+  border:1px solid var(--border);
+
+  border-radius:16px;
+
+  padding:24px;
+
+  text-decoration:none;
+
+  color:#1a2433;
+
+  display:block;
+
+  transition:.3s;
+
+}
+
+.related-card:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+
+  border-color:rgba(22,163,74,.45);
+
+}
+
+.related-card h3{
+
+  margin-bottom:10px;
+
+  color:var(--cyan);
+
+  font-size:1.05rem;
+
+}
+
+.related-card p{
+
+  color:var(--text2);
+
+  font-size:.95rem;
+
+  margin-bottom:0;
+
+}
+
+.breadcrumb{
+
+  color:var(--text2);
+
+  font-size:.9rem;
+
+  margin-bottom:20px;
+
+}
+
+.breadcrumb a{
+
+  color:var(--text2);
+
+}
+
+@media(max-width:900px){
+
+  .related-grid{
+
+    grid-template-columns:1fr;
+
+  }
+
+}
+
+/* Accessibility utility: visually hidden heading text (added 2026-10-22 for heading-order fix) */
+.sr-only{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+
+/* In-content text links (added 2026-10-22): bare paragraph/list/table links had no colour rule
+   and rendered in the browser-default blue #0000ee (2.09:1 on the dark background).
+   :where() keeps this weaker than the nav, TOC, breadcrumb and footer link rules. */
+:where(.content-section) p a,
+:where(.content-section) li a,
+:where(.content-section) td a{
+  color:var(--cyan);
+  text-decoration:underline;
+}
+
+/* =========================
+   RECORD / PLAYBACK / DOWNLOAD
+   (added 2026-11-26)
+========================= */
+
+.record-panel{
+
+  background:
+  var(--card2);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  16px;
+
+  padding:
+  22px;
+
+  margin-bottom:
+  35px;
+
+}
+
+.record-row{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:16px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:16px;
+
+}
+
+#recordBtn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:10px;
+
+  border:none;
+
+  padding:
+  15px 28px;
+
+  border-radius:
+  14px;
+
+  cursor:pointer;
+
+  font-size:1rem;
+
+  font-weight:700;
+
+  transition:.3s;
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--blue),
+  var(--cyan)
+  );
+
+  color:white;
+
+  min-height:52px;
+
+}
+
+#recordBtn:hover:not(:disabled){
+
+  transform:
+  translateY(-2px);
+
+}
+
+#recordBtn:disabled{
+
+  opacity:.45;
+
+  cursor:not-allowed;
+
+}
+
+.record-dot{
+
+  width:12px;
+
+  height:12px;
+
+  border-radius:50%;
+
+  background:white;
+
+  flex:none;
+
+}
+
+#recordBtn.recording .record-dot{
+
+  animation:pulse 1s infinite;
+
+}
+
+.record-timer{
+
+  font-size:1.15rem;
+
+  font-weight:800;
+
+  color:var(--red);
+
+  font-variant-numeric:
+  tabular-nums;
+
+}
+
+.record-status{
+
+  color:var(--cyan);
+
+  font-size:.95rem;
+
+  font-weight:600;
+
+  text-align:center;
+
+  min-height:1.6em;
+
+  margin-bottom:16px;
+
+}
+
+.record-status:empty{
+
+  margin-bottom:0;
+
+}
+
+.playback-wrap{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:14px;
+
+  align-items:center;
+
+  margin-bottom:16px;
+
+}
+
+.playback-wrap[hidden]{
+
+  display:none;
+
+}
+
+.playback-wrap audio{
+
+  width:100%;
+
+  max-width:520px;
+
+}
+
+.download-btn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  padding:
+  13px 26px;
+
+  border-radius:
+  14px;
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--green),
+  var(--cyan)
+  );
+
+  color:white;
+
+  font-weight:700;
+
+  text-decoration:none;
+
+  transition:.3s;
+
+  min-height:48px;
+
+}
+
+.download-btn:hover{
+
+  transform:
+  translateY(-2px);
+
+}
+
+.record-note{
+
+  color:var(--text2);
+
+  font-size:.95rem;
+
+  text-align:center;
+
+  max-width:640px;
+
+  margin:auto;
+
+}
+
+@media(max-width:700px){
+
+  .record-panel{
+
+    padding:18px;
+
+  }
+
+  #recordBtn{
+
+    width:100%;
+
+  }
+
+  .download-btn{
+
+    width:100%;
+
+  }
+
+}
+
+/* =========================
+   EXTRA TOOL FEATURES
+   (added 2026-11-26)
+   Speaker test, mic select,
+   hear-yourself monitor,
+   spectrum, result summary
+========================= */
+
+.extras-panel{
+
+  background:
+  var(--card2);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:
+  16px;
+
+  padding:
+  22px;
+
+  margin-bottom:
+  35px;
+
+}
+
+.extras-row{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:14px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:16px;
+
+}
+
+.extras-label{
+
+  color:var(--text2);
+
+  font-size:.9rem;
+
+  font-weight:700;
+
+  letter-spacing:.04em;
+
+  text-transform:uppercase;
+
+}
+
+.mic-select{
+
+  background:var(--card);
+
+  color:var(--text);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:12px;
+
+  padding:12px 14px;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  min-height:48px;
+
+  max-width:100%;
+
+  cursor:pointer;
+
+}
+
+.extras-btn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:10px;
+
+  border:none;
+
+  padding:
+  13px 26px;
+
+  border-radius:
+  14px;
+
+  cursor:pointer;
+
+  font-size:1rem;
+
+  font-weight:700;
+
+  transition:.3s;
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--blue),
+  var(--cyan)
+  );
+
+  color:white;
+
+  min-height:48px;
+
+}
+
+.extras-btn:hover:not(:disabled){
+
+  transform:
+  translateY(-2px);
+
+}
+
+.extras-btn:disabled{
+
+  opacity:.45;
+
+  cursor:not-allowed;
+
+}
+
+.monitor-btn.on{
+
+  background:
+  linear-gradient(
+  135deg,
+  var(--green),
+  var(--cyan)
+  );
+
+}
+
+.extras-status{
+
+  color:var(--cyan);
+
+  font-size:.95rem;
+
+  font-weight:600;
+
+  text-align:center;
+
+  min-height:1.6em;
+
+  margin-bottom:10px;
+
+}
+
+.extras-status:empty{
+
+  margin-bottom:0;
+
+  min-height:0;
+
+}
+
+.monitor-warning{
+
+  color:var(--yellow);
+
+  font-size:.9rem;
+
+  font-weight:600;
+
+  text-align:center;
+
+  margin-bottom:18px;
+
+}
+
+.spectrum-wrap{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:8px;
+
+  margin-bottom:20px;
+
+}
+
+#spectrumCanvas{
+
+  width:100%;
+
+  height:90px;
+
+  background:rgba(15,23,42,.06);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:12px;
+
+}
+
+.summary-card{
+
+  background:var(--card);
+
+  border:
+  1px solid var(--border);
+
+  border-radius:14px;
+
+  padding:18px;
+
+}
+
+.summary-title{
+
+  font-size:1.05rem;
+
+  font-weight:800;
+
+  text-align:center;
+
+  margin-bottom:12px;
+
+}
+
+.summary-row{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  gap:16px;
+
+  padding:7px 2px;
+
+  border-bottom:
+  1px solid var(--border);
+
+  color:var(--text2);
+
+  font-size:.95rem;
+
+}
+
+.summary-row span:last-child{
+
+  color:var(--text);
+
+  font-weight:700;
+
+  text-align:right;
+
+  overflow-wrap:anywhere;
+
+}
+
+.summary-card .extras-row{
+
+  margin-top:16px;
+
+  margin-bottom:6px;
+
+}
+
+@media(max-width:700px){
+
+  .extras-panel{
+
+    padding:18px;
+
+  }
+
+  .extras-btn{
+
+    width:100%;
+
+  }
+
+  .mic-select{
+
+    width:100%;
+
+  }
+
+  .extras-row .extras-label{
+
+    width:100%;
+
+    text-align:center;
+
+  }
+
+}
+
+/* === V4: MicChecker-style 3-step tool (scoped overrides) === */
+.hero-content{max-width:1200px}
+.mc-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left;align-items:start}
+.mc-step{background:#fbfcfb;border:1px solid var(--border);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.mc-step-head{display:flex;align-items:center;gap:12px}
+.mc-num{width:34px;height:34px;border-radius:50%;background:#ffffff;border:1.5px solid rgba(15,23,42,.25);color:#1a2433;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;font-size:1rem}
+.mc-step:first-child .mc-num{background:#16a34a;border-color:#16a34a;color:#fff}
+.mc-step-head h3{font-size:1.3rem;font-weight:800;color:#1a2433;line-height:1.2}
+.mc-step-sub{color:var(--text2);font-size:.98rem;line-height:1.6}
+.mc-step .status-row{margin-bottom:0}
+.mc-step .visualizer-wrap{margin-bottom:0;padding:14px}
+.mc-step #visualizer{height:110px}
+.mc-step .meter-wrap{margin-bottom:0}
+.mc-step .tool-actions{margin-bottom:0;flex-direction:column;align-items:stretch;gap:12px}
+.mc-step #startBtn{width:100%;padding:18px 28px;font-size:1.1rem}
+.mc-step #stopBtn{width:100%}
+.mc-step .record-panel{margin-bottom:0}
+.mc-step .extras-row{margin-bottom:0;flex-direction:column;align-items:stretch;gap:10px}
+.mc-step .extras-label{text-align:left}
+.mc-step .mic-select{width:100%}
+.mc-step .extras-btn{width:100%}
+.mc-step .extras-status{margin-bottom:0}
+.mc-step .monitor-warning{margin-bottom:0}
+.mc-step .spectrum-wrap{margin-bottom:0}
+.mc-step .tool-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.mc-step .info-card{padding:14px}
+.mc-step .info-card p{font-size:1.05rem}
+.mc-step .summary-card{background:var(--card2)}
+.dot{background:#f59e0b}
+@media(max-width:900px){.mc-steps{grid-template-columns:1fr}}
+/* === V4: card hover (subtle, green-matching) === */
+.info-card,.affiliate-card,.summary-card,.mc-step{transition:.2s}
+.info-card:hover,.affiliate-card:hover,.summary-card:hover,.mc-step:hover{border-color:rgba(22,163,74,.45);transform:translateY(-2px);box-shadow:0 8px 20px rgba(22,163,74,.12)}
+
+/* === V4: article section cards (main only; footer excluded) === */
+main .content-section > .container{
+  background:#ffffff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:30px;
+  margin-top:14px;
+  margin-bottom:14px;
+  transition:.2s;
+}
+main .content-section > .container:hover{
+  border-color:rgba(22,163,74,.45);
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+}
+.benefit-list{list-style:none;padding-left:0}
+.benefit-list li{
+  background:#f1f5fb;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:14px 18px;
+  transition:.2s;
+}
+.benefit-list li:hover{
+  border-color:rgba(22,163,74,.45);
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(22,163,74,.12);
+}
+@media(max-width:700px){
+  main .content-section > .container{padding:20px 16px}
+}
+
+/* === V4: heading icons (green chip) === */
+.h2-icon{width:32px;height:32px;padding:5px;background:#e8f5ee;border-radius:9px;stroke:#15803d;stroke-width:1.8;vertical-align:-9px}
+.h2-icon [fill="#22D3EE"]{fill:#15803d}
+main .content-section h2:has(.h2-icon){display:flex;align-items:center}
+.card-icon{width:30px;height:30px;padding:5px;background:#e8f5ee;border-radius:8px;flex:none}
+.feature-card h3{display:flex;align-items:center;gap:10px}
+</style>
+
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-var.woff2" crossorigin>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I do a mic test with playback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Press Start Mic Test and allow microphone access. Speak and watch the level. Then press Record Voice, say a few words and play the clip back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my voice sound different in the recording?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You hear your own voice through your head as well as through the air. A recording only catches the air part. A small difference is normal in any microphone test with playback."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the playback silent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check the selected microphone and browser permission first. Also check any mute switch. Then record again and watch the level while you speak."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use headphones for mic playback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you can. Speakers can feed sound back into the microphone and cause echo. Headphones give a cleaner result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I do a mic test playback online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. This microphone test playback page runs in your browser. Allow microphone access, record a short clip and play it back. No download is needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my recording uploaded?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The recording is made and kept in your own browser. Nothing is uploaded or stored on a server."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to do a mic test with playback",
+  "description": "Mic test with playback lets you record a short clip and hear how you sound. Free in your browser. No download and no sign up needed.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Start the test",
+      "text": "Press Start Mic Test and allow microphone access."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Speak and watch",
+      "text": "Speak in your normal voice and watch the live level."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Record a clip",
+      "text": "Press Record Voice and say a few clear words."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Play it back",
+      "text": "Play the recording and listen for volume, noise and echo."
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+
+<header class="hero">
+
+  <nav class="topbar">
+    <div class="logo">Mic Test Pro</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="bluetooth-mic-test.html">Bluetooth</a>
+      <a href="usb-microphone-test.html">USB</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+
+    <p class="breadcrumb"><a href="index.html">Home</a> / Mic Test With Playback</p>
+
+    <h1>Mic Test With Playback. Record and Hear Yourself</h1>
+
+    <p class="hero-text">A mic test with playback shows more than a moving bar. Record a few words, play them back and hear what other people hear. It is free and it works in your browser.</p>
+
+    <section class="tool-card mc-card">
+
+      <h2 class="sr-only">Microphone Test Results</h2>
+
+      <div class="mc-steps">
+
+        <div class="mc-step">
+          <div class="mc-step-head"><span class="mc-num">1</span><h3>Start</h3></div>
+          <p class="mc-step-sub">Press the green button and allow microphone access when your browser asks. Using more than one mic? Pick it below.</p>
+          <div class="tool-actions">
+        <button id="startBtn" aria-label="Start microphone test">Start Mic Test</button>
+        <button id="stopBtn" aria-label="Stop microphone test">Stop Test</button>
+      </div>
+          <div class="extras-row">
+
+          <label class="extras-label" for="micSelect">Microphone</label>
+
+          <select id="micSelect" class="mic-select" aria-label="Choose which microphone to test">
+            <option value="">Default microphone</option>
+          </select>
+
+        </div>
+        </div>
+
+        <div class="mc-step">
+          <div class="mc-step-head"><span class="mc-num">2</span><h3>Talk</h3></div>
+          <p class="mc-step-sub">Speak at your normal volume and watch the waveform, level meter and readings update live.</p>
+          <div class="status-row">
+        <div class="status-box">
+          <span class="dot"></span>
+          <span id="micStatus">Waiting For Permission</span>
+        </div>
+        <div class="status-box">
+          <span>Input Level:</span>
+          <span id="volumeText">0%</span>
+        </div>
+      </div>
+          <div class="visualizer-wrap">
+        <canvas id="visualizer" role="img" aria-label="Live microphone waveform visualizer"></canvas>
+      </div>
+          <div class="meter-wrap">
+        <div class="meter-bar">
+          <div class="meter-fill" id="meterFill"></div>
+        </div>
+      </div>
+          <div class="tool-grid">
+        <div class="info-card"><h3>Noise Level</h3><p id="noiseLevel">Not yet</p></div>
+        <div class="info-card"><h3>Mic Quality</h3><p id="qualityLevel">Not yet</p></div>
+        <div class="info-card"><h3>Latency</h3><p id="latencyLevel">Not yet</p></div>
+        <div class="info-card"><h3>Device</h3><p id="deviceName">Not Connected</p></div>
+      </div>
+          <div class="summary-card">
+
+          <h3 class="summary-title">Your Test Result</h3>
+
+          <div class="summary-row"><span>Mic status</span><span id="sumStatus">Not started</span></div>
+
+          <div class="summary-row"><span>Input level</span><span id="sumLevel">0%</span></div>
+
+          <div class="summary-row"><span>Noise level</span><span id="sumNoise">Not yet</span></div>
+
+          <div class="summary-row"><span>Latency</span><span id="sumLatency">Not yet</span></div>
+
+          <div class="summary-row"><span>Device</span><span id="sumDevice">Not Connected</span></div>
+
+          <div class="extras-row">
+
+            <button id="copyResultBtn" class="extras-btn" aria-label="Copy your test result as text">
+              Copy Result
+            </button>
+
+          </div>
+
+          <p id="copyStatus" class="extras-status" role="status" aria-live="polite"></p>
+
+        </div>
+        </div>
+
+        <div class="mc-step">
+          <div class="mc-step-head"><span class="mc-num">3</span><h3>Hear yourself</h3></div>
+          <p class="mc-step-sub">Record a short clip and play it back, check your speakers, or listen to your own voice live.</p>
+          <div class="record-panel">
+
+        <div class="record-row">
+
+          <button id="recordBtn" aria-label="Record your voice" disabled>
+            <span class="record-dot"></span>
+            <span id="recordBtnText">Record Voice</span>
+          </button>
+
+          <span id="recordTimer" class="record-timer" hidden>00:00</span>
+
+        </div>
+
+        <p id="recordStatus" class="record-status" role="status" aria-live="polite"></p>
+
+        <div id="playbackWrap" class="playback-wrap" hidden>
+
+          <audio id="playbackAudio" controls aria-label="Play back your recording"></audio>
+
+          <a id="downloadBtn" class="download-btn" href="#" download="mic-test-recording.wav">Download Recording</a>
+
+        </div>
+
+        <p class="record-note">
+          Optional: start the test, then press Record Voice to hear how you sound (up to 60 seconds). Your recording is created and kept only in your own browser. Nothing is uploaded or stored on any server. Press Download to save it to your device.
+        </p>
+
+      </div>
+          <div class="extras-row">
+
+          <button id="speakerBtn" class="extras-btn" aria-label="Play a test sound to check your speakers or headphones">
+            Test Speakers
+          </button>
+
+          <button id="monitorBtn" class="extras-btn monitor-btn" aria-pressed="false" aria-label="Hear your own voice through your headphones">
+            <span id="monitorBtnText">Hear Yourself: Off</span>
+          </button>
+
+        </div>
+          <p id="speakerStatus" class="extras-status" role="status" aria-live="polite"></p>
+          <p id="monitorStatus" class="extras-status" role="status" aria-live="polite"></p>
+          <p class="monitor-warning">
+          Hear Yourself: use headphones. With speakers you will hear echo and feedback.
+        </p>
+          <div class="spectrum-wrap">
+
+          <span class="extras-label">Sound spectrum (bass to treble)</span>
+
+          <canvas id="spectrumCanvas" role="img" aria-label="Live sound spectrum bars, bass on the left to treble on the right"></canvas>
+
+        </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</header>
+<main>
+<section class="content-section"><div class="container"><h2>Why Playback Tells You More</h2>
+<p>A level meter only shows that sound reached the microphone. It cannot tell you if your voice is clear. A <strong>mic test with playback</strong> can. You hear the volume, the room noise and any echo with your own ears.</p>
+<p>That is why this online mic test with playback sits at the top of the page. Start the test, record a short clip and listen before your call, stream or game. Our <a href="index.html">free mic test</a> home page has the same tool if you want the plain version.</p>
+<img class="page-img" src="images/playback-1-record.webp" srcset="images/playback-1-record-480.webp 480w, images/playback-1-record-768.webp 768w, images/playback-1-record.webp 1200w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 90vw, 1000px" alt="mic test with playback record button and voice level" width="1200" height="675" loading="lazy">
+</div></section>
+<section class="content-section"><div class="container"><h2>How To Run The Test</h2>
+<ol><li>Press <strong>Start Mic Test</strong> and allow microphone access.</li>
+<li>Pick the right microphone if you have more than one.</li>
+<li>Speak in your normal voice and watch the level move.</li>
+<li>Press <strong>Record Voice</strong> and say a full sentence.</li>
+<li>Play the clip back and listen with care.</li></ol>
+<p>Keep it simple. Use the voice you use on a real call. Shouting into the mic gives a false result and helps nobody.</p>
+<p>Want to hear yourself while you speak? The Hear Yourself button gives live mic playback through your headphones. People call this a mic test with live playback or a mic test playback live check. Keep the volume modest so the sound stays comfortable.</p>
+<p>This page is a mic test playback online free tool, so there is nothing to install. A mic test with recording and a mic test with audio playback both point to the same simple idea. Record your voice, then listen to the sound with care.</p>
+<p>On a Windows computer, the same steps work for a microphone test playback windows 11 check. Choose the right input in the browser first. Then record your clip here.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>What To Listen For</h2>
+<p>First, check the words. Can you understand every word without effort? If speech sounds muffled, the mic may be too far away or covered.</p>
+<p>Next, check the volume. Your voice should sit in a clear middle range. Very soft speech makes people turn you up. Very loud speech can crackle.</p>
+<p>Then listen for the room. Fans, keyboards and traffic often hide under your voice. You may not notice them until the mic playback test plays them back.</p>
+<p>Also listen for feedback, delay and echo. A mic test with feedback often means speakers are too close or too loud. A mic test with delay can feel odd when you hear your voice a moment late. A mic test with echo usually sounds hollow, as if you spoke in an empty room.</p>
+<img class="page-img" src="images/playback-2-listen.webp" srcset="images/playback-2-listen-480.webp 480w, images/playback-2-listen-768.webp 768w, images/playback-2-listen.webp 1200w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 90vw, 1000px" alt="microphone test with playback listening check for hiss and echo" width="1200" height="675" loading="lazy">
+<p>One more thing. Your recorded voice may sound thinner than you expect. That is normal. You hear yourself through your head too, and a recording cannot catch that part.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>What You Hear And What To Do</h2>
+<p>Use this table after your first clip. Change one thing at a time. Then record the same sentence again so you can compare fairly.</p>
+<table><thead><tr><th>What you hear</th><th>Likely cause</th><th>What to try</th></tr></thead><tbody>
+<tr><td>Very quiet voice</td><td>Low input volume or mic too far away</td><td>Move closer and raise input volume. See our <a href="microphone-too-quiet.html">microphone too quiet guide</a>.</td></tr>
+<tr><td>Loud and crackly voice</td><td>Input volume too high</td><td>Lower the input volume and move back a little.</td></tr>
+<tr><td>Constant hiss or hum</td><td>Fan noise, cable or port trouble</td><td>Move away from fans. Try another port or cable.</td></tr>
+<tr><td>Echo or feedback in the clip</td><td>Speakers feeding sound into the mic</td><td>Use headphones for the test and for calls. Lower speaker volume if you must use speakers.</td></tr>
+<tr><td>Muffled or robotic voice</td><td>Wrong mic selected or weak wireless link</td><td>Pick the right input. Try a wired mic if you have one.</td></tr>
+<tr><td>No sound at all</td><td>Permission blocked or mic muted</td><td>Allow access in the browser and check mute switches.</td></tr>
+</tbody></table>
+</div></section>
+<section class="content-section"><div class="container"><h2>Headphones Make A Cleaner Test</h2>
+<p>Speakers can cause trouble. Your voice leaves the speakers, enters the mic again and comes back as echo. A hear yourself mic test through speakers can even squeal.</p>
+<img class="page-img" src="images/playback-3-headphones.webp" srcset="images/playback-3-headphones-480.webp 480w, images/playback-3-headphones-768.webp 768w, images/playback-3-headphones.webp 1200w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 90vw, 1000px" alt="mic playback with headphones to avoid echo" width="1200" height="675" loading="lazy">
+<p>No headphones? Keep speaker volume low and sit a bit further from them. The result will still tell you if the mic works.</p>
+<p>Some apps and systems offer noise control. A mic test with noise cancellation or a mic test with noise suppression can sound cleaner in a busy room. It can also make your voice sound flat. Record once with the setting on and once with it off, then keep the clearer result.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>Which Microphones Can You Test</h2>
+<p>Most microphones your browser can see will work here. Laptop mics, USB mics, headset mics and many wireless earbuds all count. Pick the device in the list before you record.</p>
+<p>Using a headset? Our <a href="headset-mic-test.html">headset mic test</a> page walks through boom position and mute switches. Gamers can also use the <a href="gaming-mic-test.html">gaming mic test</a> before a session.</p>
+<p>People search for a steam mic test, a fortnite mic test or an xbox mic test before they play. The idea is the same each time. Test the mic here first, then check voice settings inside the game or app.</p>
+<p>The same goes if you need to test airpods mic quality before a call. Pair the earbuds, choose them as the input and record a clip. Wireless mics can sound thinner than wired ones. The playback will show it.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>Compare Two Microphones</h2>
+<p>Not sure which mic sounds better? Record the same sentence with each one. Keep your distance and volume the same both times.</p>
+<p>Play both clips back to back. Pick the one with clearer words and less room noise. A quick mic test with playback makes the winner easy to hear.</p>
+<p>You can use the same method for a mic test with sound settings. Change one setting, record the same sentence and listen again. Small changes are easier to judge this way.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>If The Playback Is Silent</h2>
+<p>Start with permission. Click the lock icon in the address bar and allow microphone access for this site. Then reload the page and try again.</p>
+<p>Next, check the selected input. Browsers love to pick a laptop mic when you wanted a headset. Also look for a mute switch on the cable or the mic itself.</p>
+<p>Close other apps that may hold the mic. A call app in the background can grab it first. When you mic test hear yourself with no sound at all, this is a common cause.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>Your Recording Stays With You</h2>
+<p>The clip is made in your browser and stays there. Nothing is uploaded and nothing is stored on a server. You can download the clip if you want to keep it.</p>
+<p>That matters when you test before work calls. Say what you need to say. Close the tab and the clip is gone.</p>
+<p>Ready when you are. Run the mic test with playback at the top of this page, listen once, fix one thing if needed and test again.</p>
+</div></section>
+<section class="content-section"><div class="container"><h2>Questions People Ask</h2><div class="faq"><details><summary>How do I do a mic test with playback?</summary><p>Press Start Mic Test and allow microphone access. Speak and watch the level. Then press Record Voice, say a few words and play the clip back.</p></details><details><summary>Why does my voice sound different in the recording?</summary><p>You hear your own voice through your head as well as through the air. A recording only catches the air part. A small difference is normal in any microphone test with playback.</p></details><details><summary>Why is the playback silent?</summary><p>Check the selected microphone and browser permission first. Also check any mute switch. Then record again and watch the level while you speak.</p></details><details><summary>Should I use headphones for mic playback?</summary><p>Yes, if you can. Speakers can feed sound back into the microphone and cause echo. Headphones give a cleaner result.</p></details><details><summary>Can I do a mic test playback online?</summary><p>Yes. This microphone test playback page runs in your browser. Allow microphone access, record a short clip and play it back. No download is needed.</p></details><details><summary>Is my recording uploaded?</summary><p>No. The recording is made and kept in your own browser. Nothing is uploaded or stored on a server.</p></details></div></div></section>
+</main>
+<footer class="content-section site-footer">
+  <div class="container">
+    <div class="faq">
+      <details>
+        <summary>Privacy Policy</summary>
+        <p>This tool does not upload, store, or share your audio. All processing happens locally in your browser.</p>
+      </details>
+      <details>
+        <summary>Contact</summary>
+        <p>medicalaffairs803@gmail.com</p>
+      </details>
+    </div>
+  </div>
+  <div class="footer-bottom"><div style="text-align:center;margin:6px 0 10px;"><a href="https://www.betterlaunch.co/product/mic-test-pro"><img src="https://www.betterlaunch.co/badge-find-dark.svg" alt="betterlaunch.co" width="200" height="56"></a></div>
+  © 2026 Mic Test Pro</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
